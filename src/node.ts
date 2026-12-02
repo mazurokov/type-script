@@ -33,7 +33,7 @@ type Task = {
 
 const tasks: Task[] = [
   { id: 1, title: "Вивчити типи", done: true, description: "Потрібно вивчити основи TypeScript" },
-  { id: "2", title: "Написати функцію", done: false },
+  { id: 2, title: "Написати функцію", done: false },
 ]
 
 console.log(tasks);
