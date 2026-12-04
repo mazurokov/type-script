@@ -37,3 +37,14 @@ const tasks: Task[] = [
 ]
 
 console.log(tasks);
+
+function formatTask(task: Task): string {
+  const status = task.done ? "Виконано" : "Не виконано";
+  const description = task.description ?? "Опис відсутній";
+
+  return `#${task.id} ${task.title} | ${status} | ${description}`;
+}
+
+const formattedTasks: string[] = tasks.map(formatTask);
+
+console.log(formattedTasks.join("\n"));
